@@ -1,0 +1,26 @@
+# local working notes
+ignore/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.ruff_cache/
+.mypy_cache/
+
+# env
+.env
+.env.*
+!.env.example
+
+# data (large binaries — not in repo)
+data/chroma/
+data/pdfs/
+
+# ide
+.idea/
+.vscode/
+.DS_Store
